@@ -1,9 +1,0 @@
-node_modules/
-.env
-.env.*
-!.env.example
-session/
-auth_info/
-store/
-*.log
-.DS_Store
